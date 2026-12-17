@@ -27,6 +27,12 @@ rivals_skin_icons/1054505.png
 rivals_skin_icons/1015.png
 rivals_hero_icons/1068.png
 rivals_hero_icons/1067.png
+rivals_skin_icons/1022002.png
+rivals_skin_icons/1037003.png
+rivals_skin_icons/1039002.png
+rivals_skin_icons/1041002.png
+rivals_skin_icons/1058002.png
+rivals_skin_icons/1063002.png
 rivals_skin_icons/1026002.png
 rivals_skin_icons/1033003.png
 rivals_skin_icons/1033004.png
